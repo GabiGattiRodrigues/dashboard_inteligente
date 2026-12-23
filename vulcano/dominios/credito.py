@@ -133,7 +133,8 @@ DOMINIO = Dominio(
                "Aprovação acima de 72% costuma indicar afrouxamento de política."),
     ],
     sinonimos_metrica={
-        "originacao": ["originacao", "originado", "liberado", "volume liberado",
+        "originacao": ["emprestou", "emprestamos",
+                        "originacao", "originado", "liberado", "volume liberado",
                        "concessao", "desembolso"],
         "propostas": ["proposta", "propostas", "pedido de crédito", "solicitacao"],
         "contratos": ["contrato", "contratos", "aprovado", "aprovados"],

@@ -1,5 +1,5 @@
 """
-Analytics com agente — seis domínios, um motor.
+Analytics com agente — sete domínios, um motor.
 
 Ponto de entrada do Streamlit. Este arquivo cuida SÓ da tela: leitura de
 estado, layout e chamada dos motores. Nenhuma conta acontece aqui — toda
@@ -44,7 +44,9 @@ from vulcano.periodos import (NIVEIS_COMPARACAO, PRESETS, contra_dia,
                               montar_preset, rotulo_preset)
 from vulcano.semantica import Dominio
 
+import telas_avaliacao
 import telas_campanhas
+import telas_cx
 import telas_logistica
 import telas_pld
 
@@ -253,6 +255,16 @@ DECISOES = [
      "é costume: vem da curva de quantos pendentes ainda chegam em cada dia "
      "depois do prometido, com intervalo de Wilson — e no Olist ela mostra "
      "que o D+7 é cedo demais para reenviar no automático."),
+    ("Por que a prova dos agentes tem perguntas que eles devem recusar",
+     "Na primeira rodada, \"quanto custa um iPhone?\" recebia a receita do "
+     "mês: a frase tinha \"quanto\", e a métrica principal entrava como "
+     "padrão. Esse erro não aparece numa prova só com perguntas boas. E a nota "
+     "que vale é a das perguntas novas, porque a das que serviram para "
+     "corrigir sobe sozinha."),
+    ("Por que CX lê contato por pedido, e não volume",
+     "Vender mais gera mais contato, e isso não é problema de atendimento. A "
+     "variação é aberta em efeito pedidos e efeito problema por motivo e "
+     "região, e as duas partes somam exatamente a diferença."),
 ]
 
 
@@ -342,6 +354,16 @@ DECISOES_EN = [
      "pending orders still arrive on each day after the promise, with a "
      "Wilson interval — and on Olist it shows that D+7 is too early for an "
      "automatic resend."),
+    ("Why the agents' test has questions they should decline",
+     "On the first run, \"how much is an iPhone?\" got the month's revenue: "
+     "the sentence asked \"how much\", and the main metric came in as the "
+     "default. That error doesn't show in a test made only of good questions. "
+     "And the score that counts is the one on new questions, because the one "
+     "on questions used for fixing goes up by itself."),
+    ("Why CX reads contacts per order, not volume",
+     "Selling more brings more contacts, and that isn't a support problem. "
+     "The change splits into an order effect and a problem effect by reason "
+     "and region, and the two parts add up exactly to the difference."),
 ]
 
 
@@ -355,8 +377,8 @@ def render_capa() -> None:
 
     agentes = " · ".join(d.agente_nome for d in listar())
     n = len(listar())
-    quantos = L({3: "Três", 4: "Quatro", 5: "Cinco", 6: "Seis"}.get(n, str(n)),
-                {3: "Three", 4: "Four", 5: "Five", 6: "Six"}.get(n, str(n)))
+    quantos = L({3: "Três", 4: "Quatro", 5: "Cinco", 6: "Seis", 7: "Sete"}.get(n, str(n)),
+                {3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven"}.get(n, str(n)))
     # O elenco e opcional de proposito: sem o arquivo, o cabecalho volta a ser
     # so o texto, em vez de mostrar imagem quebrada.
     uri_elenco = asset_uri("elenco.webp")
@@ -394,10 +416,9 @@ def render_capa() -> None:
     )
 
     st.markdown(L("#### Escolha um domínio", "#### Pick a domain"))
-    # Três por linha: com seis domínios lado a lado cada cartão ficava com a
-    # largura de uma coluna de jornal e o texto quebrava a cada duas palavras.
+    # Seis cabem em 3 + 3; sete ficam em 4 + 3, sem cartão sozinho no fim.
     doms = listar()
-    por_linha = 3 if len(doms) > 5 else len(doms)
+    por_linha = {6: 3, 7: 4, 8: 4}.get(len(doms), min(len(doms), 5))
     pares = []
     for i in range(0, len(doms), por_linha):
         cols = st.columns(por_linha, gap="small")
@@ -478,6 +499,10 @@ cuida da entrega: o que venceu e não chegou, e de quem é a vez de agir. O
 Vulcão monta a fila de travados com a régua D+3/D+7 — cobrar a transportadora,
 depois falar com o cliente — e lê um gráfico de controle por origem para
 separar o atraso que é ruído do que é a malha saindo do controle.
+
+O sétimo, **CX e Atendimento**, pergunta por que o cliente precisou chamar. O
+Boris separa o contato que veio de vender mais do que veio de problema,
+aponta motivo e região, e confere se responder mais rápido resolveu mesmo.
         """,
         """
 Every area that depends on data has the same queue: someone needs a number,
@@ -516,8 +541,16 @@ turn it is to act. Vulcão builds the stuck-order queue with the D+3/D+7 rule �
 chase the carrier, then contact the customer — and reads a control chart by
 origin to separate the delay that's noise from the network going out of
 control.
+
+The seventh, **CX & Support**, asks why the customer had to reach out. Boris
+separates contacts that came from selling more from contacts that came from a
+problem, points at reason and region, and checks whether replying faster
+really solved it.
         """))
 
+    telas_avaliacao.resumo_capa()
+
+    st.write("")
     st.markdown(L("#### Como é feito", "#### How it's built"))
     cols = st.columns(4, gap="small")
     for col, (n, titulo, texto) in zip(cols, L(ARQUITETURA, ARQUITETURA_EN)):
@@ -1481,11 +1514,15 @@ def render_dashboard(chave: str) -> None:
         "travados": L("Pedidos travados", "Stuck orders"),
         "campanhas": L("Campanhas", "Campaigns"),
         "controle": L("Controle por origem", "Control by origin"),
+        "motivos": L("Onde subiu o contato", "Where contacts went up"),
         "comparacao": L("Comparação de períodos", "Period comparison"),
+        "avaliacao": L("O agente acerta?", "Does the agent get it right?"),
         "causa": L("Causa raiz", "Root cause"),
         "sobre": L("Sobre os dados", "About the data"),
     }
     ordem = ["alertas", "agente"]
+    if dom.chave == "cx":
+        ordem += ["motivos"]
     if dom.chave == "pld":
         ordem += ["clientes"]
     if dom.chave == "logistica":
@@ -1499,7 +1536,7 @@ def render_dashboard(chave: str) -> None:
         ordem += ["regras"]
     if dom.chave == "logistica":
         ordem += ["controle"]
-    ordem += ["comparacao", "causa", "sobre"]
+    ordem += ["comparacao", "causa", "avaliacao", "sobre"]
     abas = dict(zip(ordem, st.tabs([nomes[k] for k in ordem])))
 
     with abas["alertas"]:
@@ -1523,10 +1560,15 @@ def render_dashboard(chave: str) -> None:
     if dom.chave == "logistica":
         with abas["controle"]:
             telas_logistica.aba_controle(con, dom, dmin, dmax, fim, filtros)
+    if dom.chave == "cx":
+        with abas["motivos"]:
+            telas_cx.aba_motivos(con, dom, inicio, fim, comp, filtros)
     with abas["comparacao"]:
         aba_comparacao(con, dom, fim, filtros)
     with abas["causa"]:
         aba_causa_raiz(con, dom, dmin, dmax, fim, filtros)
+    with abas["avaliacao"]:
+        telas_avaliacao.aba_avaliacao(con, dom)
     with abas["sobre"]:
         st.markdown(L("#### Procedência", "#### Provenance"))
         st.markdown(md(dom.fonte))

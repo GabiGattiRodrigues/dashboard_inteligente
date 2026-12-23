@@ -54,6 +54,11 @@ CORTES = [
     # direita, os dois de bandana.
     ("vulcao.png", "vulcao-animada", .288, .272, .205),
     ("vulcao.png", "vulcao-alerta",  .735, .318, .195),
+    # Boris: as duas poses vêm da arte da turma (1536 x 1024). O sorriso está
+    # em cima à esquerda; o olhar atento, em cima à direita. Cada pose foi
+    # segmentada separada: na arte inteira o modelo mistura com a turma.
+    ("boris.png", "boris-animada", .3145, .2050, .1400),
+    ("boris.png", "boris-alerta",  .6880, .2050, .1400),
 ]
 
 LADO = 320   # 2x do maior uso na tela (160 px na capa)

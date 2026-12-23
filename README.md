@@ -1,11 +1,11 @@
-# Analytics com agente — seis domínios, um motor
+# Analytics com agente — sete domínios, um motor
 
 Produto de analytics em que o agente não é um chatbot colado ao lado do
 dashboard: ele lê a mesma camada semântica que desenha os gráficos, respeita os
 mesmos filtros e devolve o mesmo número, por construção.
 
-Seis domínios rodam no mesmo motor — **Marketing e CRM**, **Crédito**,
-**Produto e Operação**, **Compliance e PLD**, **People Analytics** e **Logística** — cada um com o seu próprio
+Sete domínios rodam no mesmo motor — **Marketing e CRM**, **Crédito**,
+**Produto e Operação**, **Compliance e PLD**, **People Analytics**, **Logística** e **CX e Atendimento** — cada um com o seu próprio
 agente, com nome, rosto, personalidade e vocabulário:
 
 | Agente | Domínio | Como fala |
@@ -16,10 +16,11 @@ agente, com nome, rosto, personalidade e vocabulário:
 | **Ravena** 🐕‍🦺 | Compliance e PLD | mais velha, calma e vigilante: sem pressa de concluir — o fato, depois a norma, depois o próximo passo, e nunca decide por ninguém |
 | **Tomoyo** 🐾 | People Analytics | jovem, ativa e animada: comemora quando acha o sinal e já quer mostrar o próximo gráfico — e firme num ponto só, fala de grupo, nunca de pessoa |
 | **Vulcão** 🐕 | Logística | energético e inteligente: fala em ritmo de operação — o que venceu, quem acionar, o que fazer hoje — e liga as pontas antes de apontar culpado |
+| **Boris** 🐺 | CX e Atendimento | husky inteligente e leal: fica do lado do cliente até o problema sair, e desconfia de resposta rápida que não resolveu |
 
 Quem responde sobre crédito não é quem responde sobre marketing, porque as
 ressalvas e o que conta como resposta boa são outros. A personalidade aparece
-no **tom** — nunca no número: os seis leem o mesmo motor e devolvem o mesmo
+no **tom** — nunca no número: os sete leem o mesmo motor e devolvem o mesmo
 valor. Cada um tem duas caras: a animada na aba de conversa e a atenta na aba
 de alertas, para a pessoa reconhecer quem está falando sem legenda.
 
@@ -41,7 +42,7 @@ interação é que fica de fora.
 
 ## O que aparece na tela
 
-Seis abas por domínio, na ordem em que a pergunta costuma chegar:
+Sete abas por domínio, na ordem em que a pergunta costuma chegar:
 
 | Aba | O que resolve |
 |---|---|
@@ -50,6 +51,7 @@ Seis abas por domínio, na ordem em que a pergunta costuma chegar:
 | **Visão geral** | cartões dizendo o que está selecionado e contra qual data está sendo comparado, e os gráficos de todas as métricas, com quebra opcional por dimensão |
 | **Comparação de períodos** | as mesmas métricas em **quatro bases ao mesmo tempo** — contra ontem, contra D-7, mês acumulado contra mês acumulado, e contra a média dos 3 mesmos dias da semana. A seta diz a direção, a cor diz o julgamento |
 | **Causa raiz** | cascata com a comparação escolhida na hora (d vs d-1, semana vs semana X, mês vs mês X), com a conta em português e exemplo numérico |
+| **O agente acerta?** | uma prova com resposta conhecida: a nota do agente, onde ele ainda erra e o botão para refazer na hora |
 | **Sobre os dados** | origem, recorte, o que é real e o que é simulado |
 
 Toda resposta do agente sai em três camadas: **o número**, **o que explica o
@@ -79,6 +81,41 @@ caindo antes — volta para a fila.
 O primeiro destes agentes, o **Vulcano**, nasceu na Petlove para fechar essa
 fila. Esta versão pública reconstrói o produto sobre dados abertos e o estende a
 outros três domínios, para mostrar a arquitetura e as decisões técnicas.
+
+---
+
+## Os agentes acertam?
+
+`vulcano/avaliacao.py` guarda perguntas com resposta conhecida para cada
+agente. Acertar é entender a pergunta, escrever o mesmo número do painel e
+bater com um SQL de referência escrito à parte. Em algumas, o certo é recusar.
+
+| Prova | Acerto |
+|---|---|
+| Primeira prova, antes de corrigir | 61/91 (67%) |
+| Primeira prova, depois de corrigir (otimista) | 88/91 (97%) |
+| **Perguntas novas** | **33/42 (79%)** |
+
+A primeira rodada achou três erros que valiam para quase todos: pergunta fora
+do assunto recebia a métrica principal ("quanto custa um iPhone?" virava
+receita do mês), "o pior X" no singular mostrava os melhores, e pergunta em
+inglês com a tela em português não era entendida. Os três foram corrigidos, e
+alguns sinônimos entraram a partir dessas perguntas. As perguntas novas foram
+escritas depois da primeira rodada, e nenhum sinônimo saiu delas: é a nota que
+vale. O conjunto é pequeno, então ela é uma indicação, não uma garantia.
+
+A prova roda sem LLM. Para medir o caminho com o modelo:
+`python scripts/avaliar_agentes.py --llm` (usa a sua chave).
+
+## CX e Atendimento — o Boris
+
+Base simulada de um e-commerce fictício (`scripts/build_cx.py`), com três
+histórias declaradas: Black Friday, robô no chat e um problema de entrega no
+Nordeste. A aba **Onde subiu o contato** abre a variação em *efeito pedidos*
+(vendeu mais) e *efeito problema* (mais gente chamando por pedido), por motivo
+e região, fechando exatamente com a diferença. A segunda leitura compara
+velocidade, resolução e CSAT por canal com um ano antes. É um antes e depois,
+não um experimento, e a tela diz isso.
 
 ---
 

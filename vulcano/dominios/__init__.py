@@ -21,17 +21,22 @@ from typing import Any
 
 from .. import i18n
 from ..semantica import Dominio
-from . import credito, logistica, marketing, people, pld, produto
+from . import credito, cx, logistica, marketing, people, pld, produto
 
-_MODULOS = (marketing, credito, produto, pld, people, logistica)
+_MODULOS = (marketing, credito, produto, pld, people, logistica, cx)
 
 DOMINIOS: dict[str, Dominio] = {m.DOMINIO.chave: m.DOMINIO for m in _MODULOS}
 _EN: dict[str, dict[str, Any]] = {m.DOMINIO.chave: getattr(m, "EN", {})
                                   for m in _MODULOS}
 
-ORDEM = ["marketing", "credito", "produto", "pld", "people", "logistica"]
+ORDEM = ["marketing", "credito", "produto", "pld", "people", "logistica", "cx"]
 
 _CACHE_EN: dict[str, Dominio] = {}
+
+
+def textos_en(chave: str) -> dict[str, Any]:
+    """O catálogo em inglês declarado pelo domínio."""
+    return _EN.get(chave) or {}
 
 
 def _somar(pt: dict[str, list[str]], en: dict[str, list[str]]

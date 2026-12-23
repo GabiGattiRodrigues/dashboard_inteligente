@@ -277,7 +277,22 @@ def _sinonimos_metrica(dom: Dominio) -> dict[str, list[str]]:
         fora.setdefault(chave, [])
         if m.rotulo.lower() not in [x.lower() for x in fora[chave]]:
             fora[chave].append(m.rotulo)
-    return fora
+    return _com_ingles(fora, dom.chave, "sinonimos_metrica")
+
+
+def _com_ingles(sinonimos: dict[str, list[str]], chave_dominio: str,
+                qual: str) -> dict[str, list[str]]:
+    """Soma os sinônimos em inglês também com a tela em português.
+
+    A promessa do painel é entender as duas línguas o tempo todo, e só valia
+    num sentido: em inglês entrava o português, em português "approval rate"
+    não casava com nada. A avaliação pegou em cinco domínios.
+    """
+    from .dominios import textos_en
+    for chave, termos in textos_en(chave_dominio).get(qual, {}).items():
+        if chave in sinonimos:
+            sinonimos[chave] += [x for x in termos if x not in sinonimos[chave]]
+    return sinonimos
 
 
 def _sinonimos_dimensao(dom: Dominio) -> dict[str, list[str]]:
@@ -286,10 +301,34 @@ def _sinonimos_dimensao(dom: Dominio) -> dict[str, list[str]]:
         fora.setdefault(chave, [])
         if d.rotulo.lower() not in [x.lower() for x in fora[chave]]:
             fora[chave].append(d.rotulo)
-    return fora
+    return _com_ingles(fora, dom.chave, "sinonimos_dimensao")
 
 
 def interpretar_deterministico(pergunta: str, ctx: Contexto) -> dict[str, Any]:
+    """
+    O plano, com uma trava: sem métrica, sem dimensão e sem conversa anterior,
+    pergunta que pede dado NÃO recebe a métrica padrão do painel.
+
+    "Quanto custa um iPhone?" tem "quanto", e por isso recebia a receita do
+    mês. "Quantos motoristas temos?" recebia o percentual no prazo. É o pior
+    erro possível, porque tem cara de resposta. A avaliação
+    (vulcano/avaliacao.py) mostrou isso em todos os domínios.
+    """
+    plano = _interpretar(pergunta, ctx)
+    if plano["intencao"] in ("total", "ranking", "tendencia", "comparacao"):
+        dom = ctx.dominio
+        continua = eh_continuacao(pergunta) and bool(ctx.ultimo_plano)
+        # "vai piorar?" e "faz uma previsão" falam do painel aberto e seguem
+        # com a métrica principal. "Qual a previsão do tempo amanhã?" não.
+        do_painel = (plano["intencao"] == "tendencia"
+                     and len(_normalizar(pergunta).split()) <= 4)
+        if not (continua or do_painel or _casar(pergunta, _sinonimos_metrica(dom))
+                or _casar(pergunta, _sinonimos_dimensao(dom))):
+            plano["intencao"] = "nao_entendi"
+    return plano
+
+
+def _interpretar(pergunta: str, ctx: Contexto) -> dict[str, Any]:
     dom = ctx.dominio
     t = _normalizar(pergunta)
     anterior = ctx.ultimo_plano or {}
@@ -472,7 +511,9 @@ def interpretar_deterministico(pergunta: str, ctx: Contexto) -> dict[str, Any]:
     tem_mais = bool(dimensao_dita) and (re.search(
         r"\b(tem|tinha|teve|com|concentra|perde|perdendo)\s+(o |a )?(mais|menos)\b", t)
         or re.search(r"\b(the )?(most|least|fewest)\b", t))
-    if tem_mais or re.search(r"\b(top|maiores?|menores?|melhores?|piores?|ranking|principais|"
+    # "o pior CSAT" pede ranking tanto quanto "os piores": com só o plural na
+    # lista, o singular perdia a ordenação e a resposta trazia os MELHORES.
+    if tem_mais or re.search(r"\b(top|maior(es)?|menor(es)?|melhor(es)?|pior(es)?|ranking|principais|"
                  r"quais as|quais os|largest|biggest|highest|lowest|smallest|"
                  r"best|worst|rank|leading|which are the)\b", t):
         plano["intencao"] = "ranking"
@@ -1161,6 +1202,14 @@ def executar(
                     "completed its 90 days — the metric is left empty on "
                     "purpose, not zeroed. Extend the period backwards to reach "
                     "mature cohorts."),
+                "cx": (
+                    "Aqui isso normalmente significa que os contatos do "
+                    "período ainda não completaram 7 dias — a resolução fica "
+                    "vazia de propósito, e não zerada. Amplie o período para "
+                    "trás.",
+                    "Here this usually means the period's contacts haven't "
+                    "completed 7 days yet — resolution is left empty on "
+                    "purpose, not zeroed. Extend the period backwards."),
                 "pld": (
                     "Aqui isso normalmente significa que os alertas do período "
                     "ainda não completaram 45 dias — as taxas de decisão ficam "

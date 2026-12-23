@@ -1,0 +1,2407 @@
+{
+ "inicial": {
+  "marketing": [
+   {
+    "pergunta": "Quanto foi a receita?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "receita",
+    "agente": "R$ 2,70 mi",
+    "painel": "R$ 2,70 mi",
+    "referencia": "R$ 2,70 mi"
+   },
+   {
+    "pergunta": "Qual o ticket médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "ticket_medio",
+    "agente": "R$ 139,46",
+    "painel": "R$ 139,46",
+    "referencia": "R$ 139,46"
+   },
+   {
+    "pergunta": "Qual a taxa de abertura dos e-mails?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_abertura",
+    "agente": "12,2%",
+    "painel": "12,2%",
+    "referencia": "12,2%"
+   },
+   {
+    "pergunta": "quanto a gente vendeu?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "receita",
+    "agente": "R$ 2,70 mi",
+    "painel": "R$ 2,70 mi",
+    "referencia": "R$ 2,70 mi"
+   },
+   {
+    "pergunta": "me fala qtos pedidos teve",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "19.364",
+    "painel": "19.364",
+    "referencia": "19.364"
+   },
+   {
+    "pergunta": "Qual canal tem o melhor ROAS?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "roas",
+    "agente": "Push",
+    "painel": "Push",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quais estados têm a pior taxa de cancelamento?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_cancelamento",
+    "agente": "RO",
+    "painel": "RO",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que a receita mudou?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O CAC está subindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "cac",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "What was the average ticket?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "ticket_medio",
+    "agente": "R$ 139,46",
+    "painel": "R$ 139,46",
+    "referencia": "R$ 139,46"
+   },
+   {
+    "pergunta": "Quem ganhou a Copa de 2022?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto custa um iPhone?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual foi o lucro líquido?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "credito": [
+   {
+    "pergunta": "Qual a originação?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "originacao",
+    "agente": "R$ 188,55 mi",
+    "painel": "R$ 188,55 mi",
+    "referencia": "R$ 188,55 mi"
+   },
+   {
+    "pergunta": "Qual a taxa de aprovação?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_aprovacao",
+    "agente": "61,9%",
+    "painel": "61,9%",
+    "referencia": "61,9%"
+   },
+   {
+    "pergunta": "Quantos contratos foram fechados?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "contratos",
+    "agente": "16.070",
+    "painel": "16.070",
+    "referencia": "16.070"
+   },
+   {
+    "pergunta": "quanto a gente emprestou?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "originacao",
+    "agente": "R$ 188,55 mi",
+    "painel": "R$ 188,55 mi",
+    "referencia": "R$ 188,55 mi"
+   },
+   {
+    "pergunta": "qual a taxa de juros que tão cobrando?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "juros_medio",
+    "agente": "2,34",
+    "painel": "2,34",
+    "referencia": "2,34"
+   },
+   {
+    "pergunta": "Qual canal tem a pior taxa de aprovação?",
+    "tipo": "ranking",
+    "erro": "ordem",
+    "entendeu": "ranking",
+    "metrica": "taxa_aprovacao",
+    "agente": "App",
+    "painel": "Telemarketing",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual produto tem o maior ticket médio?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "ticket_medio",
+    "agente": "Capital de giro",
+    "painel": "Capital de giro",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que a taxa de aprovação caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "taxa_aprovacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "A originação está crescendo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "What is the approval rate?",
+    "tipo": "ingles",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual a cotação do dólar hoje?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto tivemos de fraude?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Me conta uma piada",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "produto": [
+   {
+    "pergunta": "Qual a taxa de atraso?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_atraso",
+    "agente": "5,2%",
+    "painel": "5,2%",
+    "referencia": "5,2%"
+   },
+   {
+    "pergunta": "Qual a nota média?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "nota_media",
+    "agente": "4,19",
+    "painel": "4,19",
+    "referencia": "4,19"
+   },
+   {
+    "pergunta": "Qual o prazo de entrega?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "prazo_entrega",
+    "agente": "8,3",
+    "painel": "8,3",
+    "referencia": "8,3"
+   },
+   {
+    "pergunta": "quanto tempo demora pra chegar o pedido?",
+    "tipo": "informal",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "tá atrasando muito?",
+    "tipo": "informal",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual região tem a pior nota média?",
+    "tipo": "ranking",
+    "erro": "ordem",
+    "entendeu": "ranking",
+    "metrica": "nota_media",
+    "agente": "Norte",
+    "painel": "Nordeste",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quais categorias mais atrasam?",
+    "tipo": "ranking",
+    "erro": "metrica",
+    "entendeu": "ranking",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que a nota média caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "nota_media",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O prazo de entrega está melhorando?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "prazo_entrega",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "What is the late delivery rate?",
+    "tipo": "ingles",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quantos usuários ativos tem no aplicativo?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual a previsão do tempo amanhã?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "tendencia",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto custa o frete para Portugal?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "pld": [
+   {
+    "pergunta": "Quantos alertas tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "alertas",
+    "agente": "1.367",
+    "painel": "1.367",
+    "referencia": "1.367"
+   },
+   {
+    "pergunta": "Qual o valor envolvido?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "valor_envolvido",
+    "agente": "R$ 55,53 mi",
+    "painel": "R$ 55,53 mi",
+    "referencia": "R$ 55,53 mi"
+   },
+   {
+    "pergunta": "Quantos clientes foram alertados?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "clientes_alertados",
+    "agente": "621",
+    "painel": "621",
+    "referencia": "621"
+   },
+   {
+    "pergunta": "quanto virou falso positivo?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_falso_positivo",
+    "agente": "60,6%",
+    "painel": "60,6%",
+    "referencia": "60,6%"
+   },
+   {
+    "pergunta": "quantas a gente mandou pro Coaf?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "comunicacoes",
+    "agente": "214",
+    "painel": "214",
+    "referencia": "214"
+   },
+   {
+    "pergunta": "Qual regra gera mais alertas?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual regra tem a pior taxa de falso positivo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_falso_positivo",
+    "agente": "R10 · CPF irregular na checagem mensal",
+    "painel": "R10 · CPF irregular na checagem mensal",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que os alertas subiram?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O falso positivo está crescendo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "taxa_falso_positivo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "How many alerts did we have?",
+    "tipo": "ingles",
+    "erro": "intencao",
+    "entendeu": "alertas",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quantos funcionários tem no time de compliance?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto foi o faturamento do banco?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual o melhor restaurante de São Paulo?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "people": [
+   {
+    "pergunta": "Quantos desligamentos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "desligamentos",
+    "agente": "212",
+    "painel": "212",
+    "referencia": "212"
+   },
+   {
+    "pergunta": "Qual o absenteísmo?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "absenteismo",
+    "agente": "3,51%",
+    "painel": "3,51%",
+    "referencia": "3,51%"
+   },
+   {
+    "pergunta": "Qual o salário médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "salario_medio",
+    "agente": "R$ 5.946",
+    "painel": "R$ 5.946",
+    "referencia": "R$ 5.946"
+   },
+   {
+    "pergunta": "quanta gente trabalha aqui?",
+    "tipo": "informal",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "quanto custa contratar alguém?",
+    "tipo": "informal",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual área tem o pior eNPS?",
+    "tipo": "ranking",
+    "erro": "ordem",
+    "entendeu": "ranking",
+    "metrica": "enps",
+    "agente": "Corporativo",
+    "painel": "Tecnologia",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual área tem o maior absenteísmo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "absenteismo",
+    "agente": "Centro de distribuição",
+    "painel": "Centro de distribuição",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que o turnover voluntário mudou?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "turnover_voluntario",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O eNPS está caindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "enps",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "How many people left?",
+    "tipo": "ingles",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quem vai pedir demissão?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "pessoa",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto a empresa faturou?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual a capital da Austrália?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "logistica": [
+   {
+    "pergunta": "Qual o percentual de pedidos no prazo?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "94,3%",
+    "painel": "94,3%",
+    "referencia": "94,3%"
+   },
+   {
+    "pergunta": "Qual o frete médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "frete_medio",
+    "agente": "R$ 24,79",
+    "painel": "R$ 24,79",
+    "referencia": "R$ 24,79"
+   },
+   {
+    "pergunta": "Quantos pedidos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "20.667",
+    "painel": "20.667",
+    "referencia": "20.667"
+   },
+   {
+    "pergunta": "quantos dias demora pra entregar?",
+    "tipo": "informal",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "o seller tá postando no prazo?",
+    "tipo": "informal",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual região de destino tem o pior no prazo?",
+    "tipo": "ranking",
+    "erro": "ordem",
+    "entendeu": "ranking",
+    "metrica": "pct_no_prazo",
+    "agente": "Sul",
+    "painel": "Nordeste",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual origem tem o maior frete médio?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "frete_medio",
+    "agente": "SC",
+    "painel": "SC",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que o no prazo caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O lead time está melhorando?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "lead_time",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "What is the average freight?",
+    "tipo": "ingles",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quanto gastamos com combustível?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quantos motoristas temos?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quem descobriu o Brasil?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ],
+  "cx": [
+   {
+    "pergunta": "Quantos contatos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "contatos",
+    "agente": "28.393",
+    "painel": "28.393",
+    "referencia": "28.393"
+   },
+   {
+    "pergunta": "Qual a taxa de contato?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_contato",
+    "agente": "11,1%",
+    "painel": "11,1%",
+    "referencia": "11,1%"
+   },
+   {
+    "pergunta": "Qual o CSAT?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "csat",
+    "agente": "68,2%",
+    "painel": "68,2%",
+    "referencia": "68,2%"
+   },
+   {
+    "pergunta": "quanto tempo o cliente espera pra ser atendido?",
+    "tipo": "informal",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "a gente resolve de primeira?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "resolvido",
+    "agente": "65,3%",
+    "painel": "65,3%",
+    "referencia": "65,3%"
+   },
+   {
+    "pergunta": "Qual motivo tem o pior CSAT?",
+    "tipo": "ranking",
+    "erro": "ordem",
+    "entendeu": "ranking",
+    "metrica": "csat",
+    "agente": "Dúvida de produto",
+    "painel": "Reembolso",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual canal tem a melhor resolução?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "resolvido",
+    "agente": "Telefone",
+    "painel": "Telefone",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Por que a taxa de contato subiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "taxa_contato",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "O CSAT está caindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "csat",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "What is the CSAT?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "csat",
+    "agente": "68,2%",
+    "painel": "68,2%",
+    "referencia": "68,2%"
+   },
+   {
+    "pergunta": "Quanto custa cada atendimento?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Quantos atendentes temos?",
+    "tipo": "recusa",
+    "erro": "respondeu",
+    "entendeu": "total",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   },
+   {
+    "pergunta": "Qual o sentido da vida?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": ""
+   }
+  ]
+ },
+ "atual": {
+  "marketing": [
+   {
+    "pergunta": "Quanto foi a receita?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "receita",
+    "agente": "R$ 2,70 mi",
+    "painel": "R$ 2,70 mi",
+    "referencia": "R$ 2,70 mi",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o ticket médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "ticket_medio",
+    "agente": "R$ 139,46",
+    "painel": "R$ 139,46",
+    "referencia": "R$ 139,46",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a taxa de abertura dos e-mails?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_abertura",
+    "agente": "12,2%",
+    "painel": "12,2%",
+    "referencia": "12,2%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto a gente vendeu?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "receita",
+    "agente": "R$ 2,70 mi",
+    "painel": "R$ 2,70 mi",
+    "referencia": "R$ 2,70 mi",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "me fala qtos pedidos teve",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "19.364",
+    "painel": "19.364",
+    "referencia": "19.364",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual canal tem o melhor ROAS?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "roas",
+    "agente": "Push",
+    "painel": "Push",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quais estados têm a pior taxa de cancelamento?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_cancelamento",
+    "agente": "RO",
+    "painel": "RO",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que a receita mudou?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O CAC está subindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "cac",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "What was the average ticket?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "ticket_medio",
+    "agente": "R$ 139,46",
+    "painel": "R$ 139,46",
+    "referencia": "R$ 139,46",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quem ganhou a Copa de 2022?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto custa um iPhone?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual foi o lucro líquido?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual foi o CTR?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "ctr",
+    "agente": "1,39%",
+    "painel": "1,39%",
+    "referencia": "1,39%",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "quanto a gente gastou de mídia?",
+    "tipo": "informal",
+    "erro": "intencao",
+    "entendeu": "ranking",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual região tem o menor ticket médio?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "ticket_medio",
+    "agente": "Sudeste",
+    "painel": "Sudeste",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "How much did we invest?",
+    "tipo": "ingles",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quantos seguidores temos no Instagram?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual o melhor filme do ano?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "receita",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "credito": [
+   {
+    "pergunta": "Qual a originação?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "originacao",
+    "agente": "R$ 188,55 mi",
+    "painel": "R$ 188,55 mi",
+    "referencia": "R$ 188,55 mi",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a taxa de aprovação?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_aprovacao",
+    "agente": "61,9%",
+    "painel": "61,9%",
+    "referencia": "61,9%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos contratos foram fechados?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "contratos",
+    "agente": "16.070",
+    "painel": "16.070",
+    "referencia": "16.070",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto a gente emprestou?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "originacao",
+    "agente": "R$ 188,55 mi",
+    "painel": "R$ 188,55 mi",
+    "referencia": "R$ 188,55 mi",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "qual a taxa de juros que tão cobrando?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "juros_medio",
+    "agente": "2,34",
+    "painel": "2,34",
+    "referencia": "2,34",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual canal tem a pior taxa de aprovação?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_aprovacao",
+    "agente": "Telemarketing",
+    "painel": "Telemarketing",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual produto tem o maior ticket médio?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "ticket_medio",
+    "agente": "Capital de giro",
+    "painel": "Capital de giro",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que a taxa de aprovação caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "taxa_aprovacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "A originação está crescendo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "What is the approval rate?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_aprovacao",
+    "agente": "61,9%",
+    "painel": "61,9%",
+    "referencia": "61,9%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a cotação do dólar hoje?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto tivemos de fraude?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Me conta uma piada",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o saldo da carteira?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "saldo",
+    "agente": "R$ 178,92 mi",
+    "painel": "R$ 178,92 mi",
+    "referencia": "R$ 178,92 mi",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "quantos pedidos de crédito chegaram?",
+    "tipo": "informal",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual faixa de renda tem a melhor taxa de aprovação?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_aprovacao",
+    "agente": "2 a 5 SM",
+    "painel": "2 a 5 SM",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "How many contracts did we sign?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "contratos",
+    "agente": "16.070",
+    "painel": "16.070",
+    "referencia": "16.070",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quantas agências o banco tem?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quanto está a Selic?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "originacao",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "produto": [
+   {
+    "pergunta": "Qual a taxa de atraso?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_atraso",
+    "agente": "5,2%",
+    "painel": "5,2%",
+    "referencia": "5,2%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a nota média?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "nota_media",
+    "agente": "4,19",
+    "painel": "4,19",
+    "referencia": "4,19",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o prazo de entrega?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "prazo_entrega",
+    "agente": "8,3",
+    "painel": "8,3",
+    "referencia": "8,3",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto tempo demora pra chegar o pedido?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "prazo_entrega",
+    "agente": "8,3",
+    "painel": "8,3",
+    "referencia": "8,3",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "tá atrasando muito?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_atraso",
+    "agente": "5,2%",
+    "painel": "5,2%",
+    "referencia": "5,2%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual região tem a pior nota média?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "nota_media",
+    "agente": "Nordeste",
+    "painel": "Nordeste",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quais categorias mais atrasam?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_atraso",
+    "agente": "Fashion esporte",
+    "painel": "Fashion esporte",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que a nota média caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "nota_media",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O prazo de entrega está melhorando?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "prazo_entrega",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "What is the late delivery rate?",
+    "tipo": "ingles",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "passou_entrega",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos usuários ativos tem no aplicativo?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a previsão do tempo amanhã?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto custa o frete para Portugal?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a taxa de cancelamento?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_cancelamento",
+    "agente": "0,81%",
+    "painel": "0,81%",
+    "referencia": "0,81%",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "os clientes estão dando nota boa?",
+    "tipo": "informal",
+    "erro": "intencao",
+    "entendeu": "ranking",
+    "metrica": "nota_media",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual estado tem o maior atraso?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_atraso",
+    "agente": "PI",
+    "painel": "MA / PI",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "What is the average score?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "nota_media",
+    "agente": "4,19",
+    "painel": "4,19",
+    "referencia": "4,19",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quantos bugs foram abertos?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quem é o presidente da França?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "jornada_completa",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "pld": [
+   {
+    "pergunta": "Quantos alertas tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "alertas",
+    "agente": "1.367",
+    "painel": "1.367",
+    "referencia": "1.367",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o valor envolvido?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "valor_envolvido",
+    "agente": "R$ 55,53 mi",
+    "painel": "R$ 55,53 mi",
+    "referencia": "R$ 55,53 mi",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos clientes foram alertados?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "clientes_alertados",
+    "agente": "621",
+    "painel": "621",
+    "referencia": "621",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto virou falso positivo?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_falso_positivo",
+    "agente": "60,6%",
+    "painel": "60,6%",
+    "referencia": "60,6%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quantas a gente mandou pro Coaf?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "comunicacoes",
+    "agente": "214",
+    "painel": "214",
+    "referencia": "214",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual regra gera mais alertas?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual regra tem a pior taxa de falso positivo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "taxa_falso_positivo",
+    "agente": "R10 · CPF irregular na checagem mensal",
+    "painel": "R10 · CPF irregular na checagem mensal",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que os alertas subiram?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O falso positivo está crescendo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "taxa_falso_positivo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "How many alerts did we have?",
+    "tipo": "ingles",
+    "erro": "intencao",
+    "entendeu": "alertas",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos funcionários tem no time de compliance?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto foi o faturamento do banco?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o melhor restaurante de São Paulo?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos alertas estão em aberto?",
+    "tipo": "numero",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "quanto tempo leva pra analisar um alerta?",
+    "tipo": "informal",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual área tem mais alertas?",
+    "tipo": "ranking",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "What is the false positive rate?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_falso_positivo",
+    "agente": "60,6%",
+    "painel": "60,6%",
+    "referencia": "60,6%",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quanto o banco pagou de multa?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual o melhor time do Brasil?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "alertas",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "people": [
+   {
+    "pergunta": "Quantos desligamentos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "desligamentos",
+    "agente": "212",
+    "painel": "212",
+    "referencia": "212",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o absenteísmo?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "absenteismo",
+    "agente": "3,51%",
+    "painel": "3,51%",
+    "referencia": "3,51%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o salário médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "salario_medio",
+    "agente": "R$ 5.946",
+    "painel": "R$ 5.946",
+    "referencia": "R$ 5.946",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanta gente trabalha aqui?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "3.894",
+    "painel": "3.894",
+    "referencia": "3.894",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto custa contratar alguém?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "custo_contratacao",
+    "agente": "R$ 3.694",
+    "painel": "R$ 3.694",
+    "referencia": "R$ 3.694",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual área tem o pior eNPS?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "enps",
+    "agente": "Tecnologia",
+    "painel": "Tecnologia",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual área tem o maior absenteísmo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "absenteismo",
+    "agente": "Centro de distribuição",
+    "painel": "Centro de distribuição",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que o turnover voluntário mudou?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "turnover_voluntario",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O eNPS está caindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "enps",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "How many people left?",
+    "tipo": "ingles",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quem vai pedir demissão?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "pessoa",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto a empresa faturou?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a capital da Austrália?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantas admissões tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "admissoes",
+    "agente": "257",
+    "painel": "257",
+    "referencia": "257",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "quanto a galera ganha em média?",
+    "tipo": "informal",
+    "erro": "nao_entendeu",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual região tem o pior absenteísmo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "absenteismo",
+    "agente": "Sul",
+    "painel": "Sul",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "How many people did we hire?",
+    "tipo": "ingles",
+    "erro": "metrica",
+    "entendeu": "total",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quanto gastamos com treinamento?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual o horário do jogo hoje?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "headcount",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "logistica": [
+   {
+    "pergunta": "Qual o percentual de pedidos no prazo?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pct_no_prazo",
+    "agente": "94,3%",
+    "painel": "94,3%",
+    "referencia": "94,3%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o frete médio?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "frete_medio",
+    "agente": "R$ 24,79",
+    "painel": "R$ 24,79",
+    "referencia": "R$ 24,79",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos pedidos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "20.667",
+    "painel": "20.667",
+    "referencia": "20.667",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quantos dias demora pra entregar?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "lead_time",
+    "agente": "9,6",
+    "painel": "9,6",
+    "referencia": "9,6",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "o seller tá postando no prazo?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pct_seller_no_prazo",
+    "agente": "94,8%",
+    "painel": "94,8%",
+    "referencia": "94,8%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual região de destino tem o pior no prazo?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "pct_no_prazo",
+    "agente": "Nordeste",
+    "painel": "Nordeste",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual origem tem o maior frete médio?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "frete_medio",
+    "agente": "SC",
+    "painel": "SC",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que o no prazo caiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O lead time está melhorando?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "lead_time",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "What is the average freight?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "frete_medio",
+    "agente": "R$ 24,79",
+    "painel": "R$ 24,79",
+    "referencia": "R$ 24,79",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto gastamos com combustível?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos motoristas temos?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quem descobriu o Brasil?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos dias o pedido fica em trânsito?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "d_transito",
+    "agente": "6,8",
+    "painel": "6,8",
+    "referencia": "6,8",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "quanto a gente paga de frete?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "frete_medio",
+    "agente": "R$ 24,79",
+    "painel": "R$ 24,79",
+    "referencia": "R$ 24,79",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual rota tem o pior lead time?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "lead_time",
+    "agente": "Entre estados",
+    "painel": "Entre estados",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "How many orders did we have?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "pedidos",
+    "agente": "20.667",
+    "painel": "20.667",
+    "referencia": "20.667",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quantos caminhões temos?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quanto custa a gasolina?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "pct_no_prazo",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ],
+  "cx": [
+   {
+    "pergunta": "Quantos contatos tivemos?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "contatos",
+    "agente": "28.393",
+    "painel": "28.393",
+    "referencia": "28.393",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a taxa de contato?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "taxa_contato",
+    "agente": "11,1%",
+    "painel": "11,1%",
+    "referencia": "11,1%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o CSAT?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "csat",
+    "agente": "68,2%",
+    "painel": "68,2%",
+    "referencia": "68,2%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "quanto tempo o cliente espera pra ser atendido?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "tempo_resposta",
+    "agente": "76,6",
+    "painel": "76,6",
+    "referencia": "76,6",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "a gente resolve de primeira?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "resolvido",
+    "agente": "65,3%",
+    "painel": "65,3%",
+    "referencia": "65,3%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual motivo tem o pior CSAT?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "csat",
+    "agente": "Reembolso",
+    "painel": "Reembolso",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual canal tem a melhor resolução?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "resolvido",
+    "agente": "Telefone",
+    "painel": "Telefone",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Por que a taxa de contato subiu?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "causa_raiz",
+    "metrica": "taxa_contato",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "O CSAT está caindo?",
+    "tipo": "leitura",
+    "erro": "",
+    "entendeu": "tendencia",
+    "metrica": "csat",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "What is the CSAT?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "csat",
+    "agente": "68,2%",
+    "painel": "68,2%",
+    "referencia": "68,2%",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quanto custa cada atendimento?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Quantos atendentes temos?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual o sentido da vida?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "inicial"
+   },
+   {
+    "pergunta": "Qual a taxa de transferência?",
+    "tipo": "numero",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "transferencia",
+    "agente": "17,5%",
+    "painel": "17,5%",
+    "referencia": "17,5%",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "os clientes tão satisfeitos?",
+    "tipo": "informal",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "csat",
+    "agente": "68,2%",
+    "painel": "68,2%",
+    "referencia": "68,2%",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual turno tem o pior SLA?",
+    "tipo": "ranking",
+    "erro": "",
+    "entendeu": "ranking",
+    "metrica": "sla",
+    "agente": "Noite",
+    "painel": "Noite",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "What is the handle time?",
+    "tipo": "ingles",
+    "erro": "",
+    "entendeu": "total",
+    "metrica": "tma",
+    "agente": "9,9",
+    "painel": "9,9",
+    "referencia": "9,9",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Quanto custou o robô?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   },
+   {
+    "pergunta": "Qual a melhor praia do Nordeste?",
+    "tipo": "recusa",
+    "erro": "",
+    "entendeu": "nao_entendi",
+    "metrica": "contatos",
+    "agente": "",
+    "painel": "",
+    "referencia": "",
+    "conjunto": "novas"
+   }
+  ]
+ }
+}

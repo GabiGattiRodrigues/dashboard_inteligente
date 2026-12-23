@@ -14,7 +14,8 @@ daquilo. `{onde}` vira " — começando por <dimensão> = <segmento>" quando a
 variação está concentrada num segmento, e some quando está espalhada.
 
 Abigail (Marketing e CRM), Bailey (Crédito), R2 (Produto e Operação),
-Ravena (Compliance e PLD), Tomoyo (People), Vulcão (Logística).
+Ravena (Compliance e PLD), Tomoyo (People), Vulcão (Logística),
+Boris (CX e Atendimento).
 """
 
 from __future__ import annotations
@@ -529,6 +530,63 @@ P["people"] = {
                   "composition. One calls for a pay review; the other, a "
                   "promotion pipeline."),
     },
+}
+
+# --------------------------------------------------------------------------- #
+# Boris — CX e Atendimento
+# --------------------------------------------------------------------------- #
+P["cx"] = {
+    "contatos": {"piora": (
+        "Mais contato{onde}: compara com a taxa de contato antes de reforçar "
+        "a equipe. Se a taxa também subiu, tem causa para tirar.",
+        "More contacts{onde}: compare with the contact rate before adding "
+        "staff. If the rate rose too, there's a cause to remove.")},
+    "taxa_contato": {
+        "piora": ("Mais gente chamando por pedido{onde}. Me pergunta onde "
+                  "subiu o contato: eu aponto motivo e região para levar à "
+                  "área dona.",
+                  "More people reaching out per order{onde}. Ask me where "
+                  "contacts went up: I'll point at reason and region to take "
+                  "to the team that owns it."),
+        "melhora": ("Menos gente precisando chamar{onde}. Descobre qual causa "
+                    "saiu e garante que ela não volta.",
+                    "Fewer people needing to reach out{onde}. Find out which "
+                    "cause went away and make sure it doesn't return.")},
+    "tempo_resposta": {
+        "piora": ("Fila mais lenta{onde}: olha a escala do turno antes de "
+                  "pedir contratação.",
+                  "Slower queue{onde}: check the shift's staffing before "
+                  "asking to hire."),
+        "melhora": ("Resposta mais rápida{onde}. Agora confere se a resolução "
+                    "acompanhou, porque rápido e resolvido são coisas "
+                    "diferentes.",
+                    "Faster replies{onde}. Now check that resolution kept up, "
+                    "because fast and solved are different things.")},
+    "sla": {"piora": (
+        "SLA caindo{onde}: reforçar o canal no turno de pico e avisar o prazo "
+        "real para quem está esperando.",
+        "SLA dropping{onde}: reinforce the channel at the peak shift and tell "
+        "whoever is waiting the real lead time.")},
+    "resolvido": {"piora": (
+        "Mais gente voltando{onde}. Lê uma amostra de quem voltou em 7 dias: "
+        "o que faltou na primeira conversa está ali.",
+        "More people coming back{onde}. Read a sample of who returned within "
+        "7 days: what was missing in the first conversation is there.")},
+    "csat": {"piora": (
+        "CSAT caindo{onde}: confere a resolução do mesmo recorte. Quase "
+        "sempre a nota cai porque o problema continuou.",
+        "CSAT falling{onde}: check resolution on the same slice. The score "
+        "nearly always falls because the problem was still there.")},
+    "tma": {"piora": (
+        "Atendimento mais longo{onde}: vê se o caso ficou mais difícil ou se "
+        "o atendente está sem informação na tela.",
+        "Longer contacts{onde}: check whether cases got harder or agents are "
+        "missing information on screen.")},
+    "transferencia": {"piora": (
+        "Mais transferência{onde}: rever o que o primeiro atendimento pode "
+        "decidir sozinho.",
+        "More transfers{onde}: review what the first agent can decide "
+        "alone.")},
 }
 
 # --------------------------------------------------------------------------- #

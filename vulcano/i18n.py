@@ -190,6 +190,13 @@ VALORES_EN: dict[str, str] = {
     "Entregou no prazo": "Delivered on time",
     "Dentro do estado": "Same state", "Entre estados": "Interstate",
     "Não identificado": "Unidentified",
+    # --- CX
+    "Onde está meu pedido": "Where is my order",
+    "Troca e devolução": "Exchange and return", "Reembolso": "Refund",
+    "Pagamento": "Payment", "Produto com defeito": "Defective product",
+    "Cadastro e acesso": "Account and login",
+    "Dúvida de produto": "Product question", "Telefone": "Phone",
+    "Manhã": "Morning", "Tarde": "Afternoon", "Noite": "Evening",
     # --- logística
     "Outras UFs": "Other states",
     "No prazo": "On time", "Atrasou até 7 dias": "Late up to 7 days",

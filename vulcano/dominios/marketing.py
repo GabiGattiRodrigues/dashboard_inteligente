@@ -332,7 +332,8 @@ DOMINIO = Dominio(
                "Frete acima de 22% da receita corroi a margem do pedido."),
     ],
     sinonimos_metrica={
-        "receita": ["receita", "faturamento", "venda", "vendas", "gmv"],
+        "receita": ["vendeu", "vendemos",
+                        "receita", "faturamento", "venda", "vendas", "gmv"],
         "pedidos": ["pedido", "pedidos", "ordem", "ordens", "volume"],
         "itens": ["item", "itens", "unidade", "unidades", "pecas"],
         "clientes": ["cliente", "clientes", "comprador", "compradores", "base"],
