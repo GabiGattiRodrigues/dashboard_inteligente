@@ -247,6 +247,8 @@ def aba_campanhas(con, dom, inicio: date, fim: date, comp, filtros) -> None:
     # --- CRM: mensuração em 7 dias --------------------------------------- #
     bloco_mensuracao(con, dom, inicio, fim, filtros)
 
+    _conversa_projetos()
+
 
 def bloco_mensuracao(con, dom, inicio: date, fim: date, filtros) -> None:
     """A régua de quem opera CRM: recebeu → abriu → comprou em 7 dias, a
@@ -402,3 +404,28 @@ def bloco_mensuracao(con, dom, inicio: date, fim: date, filtros) -> None:
     st.markdown(md("\n\n".join(inc.relatorio(
         d.iloc[-1], f"{V(escolha)} · {L('último', 'latest')} "
         f"{i18n.data(pd.Timestamp(d.iloc[-1]['disparo']).date())}"))))
+
+
+def _conversa_projetos() -> None:
+    """Como este painel se liga aos outros projetos de mídia do portfólio."""
+    st.markdown(L("#### Achou o problema. E a verba, vai pra onde?",
+                  "#### Found the problem. So where should the budget go?"))
+    st.markdown(L("""
+Este painel mostra **o que mudou e em qual campanha**. A decisão de verba continua em outros três projetos:
+
+1. [**Ícaro**](https://icarocurvahill.streamlit.app/) divide a verba do mês entre as campanhas (CAC, LTV e ROAS).
+2. [**Multiverso**](https://multiverso-geolift.streamlit.app/) testa em algumas cidades e mede quanto a mídia trouxe de verdade.
+3. [**Prisma**](https://prisma-mmm.streamlit.app/), o MMM, junta todas as mídias, o efeito que fica para as semanas seguintes e os fatores de fora.
+
+É também o jeito de corrigir o viés do último clique que aparece aqui em cima. Cada projeto usa a própria base, então a
+ligação é de método: os números de um não entram sozinhos no outro.
+""", """
+This dashboard shows **what changed and in which campaign**. The budget decision continues in three other projects:
+
+1. [**Ícaro**](https://icarocurvahill.streamlit.app/?lang=en) splits the monthly budget across campaigns (CAC, LTV and ROAS).
+2. [**Multiverso**](https://multiverso-geolift.streamlit.app/) tests in a few cities and measures what the media really brought.
+3. [**Prisma**](https://prisma-mmm.streamlit.app/?lang=en), the MMM, brings together all channels, the effect that carries over into the following weeks and outside factors.
+
+It's also how to correct the last-click bias shown above. Each project uses its own dataset, so the link is in the method:
+one's numbers don't flow into the other on their own.
+"""))
