@@ -16,10 +16,34 @@ pergunta.
 from __future__ import annotations
 
 import os
+import sys
 from datetime import date, timedelta
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+
+
+
+def _descartar_modulos_antigos() -> None:
+    """Joga fora os módulos da memória quando algum arquivo mudou.
+
+    No Streamlit Cloud, uma atualização pode trazer o app.py novo e manter os
+    módulos antigos carregados; aí o app chama uma função que "não existe".
+    Descartar todos juntos (em vez de reler um a um) garante que ninguém fique
+    com metade da versão antiga.
+    """
+    raiz = Path(__file__).parent
+    versao = max(f.stat().st_mtime_ns for f in
+                 [*raiz.glob("vulcano/**/*.py"), *raiz.glob("telas_*.py")])
+    if getattr(sys, "_vulcano_versao", None) != versao:
+        for nome in list(sys.modules):
+            if nome == "vulcano" or nome.startswith(("vulcano.", "telas_")):
+                del sys.modules[nome]
+        sys._vulcano_versao = versao
+
+
+_descartar_modulos_antigos()
 
 from vulcano import alertas as mod_alertas
 from vulcano import i18n
