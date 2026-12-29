@@ -117,3 +117,16 @@ def test_mensuracao_da_abigail_bate_com_a_tabela():
     from vulcano.formatacao import pct
     assert pct(v["r_abriu"], 2, False) in r.texto
     assert pct(v["lift"], 0) in r.texto
+
+
+def test_pergunta_de_verba_leva_ao_dedalo_e_dado_continua_dado():
+    """Decisão de verba aponta para o Dédalo; número de investimento é da Abigail."""
+    for q in ("Onde investir a verba?", "Onde devo investir a verba de mídia?",
+              "quanto eu coloco em cada campanha?",
+              "Where should I invest the budget?"):
+        r = perguntar(CON, q, _ctx())
+        assert "dedalo-midia.streamlit.app" in r.texto, q
+    for q in ("Qual o investimento por canal?", "Quanto foi investido em mídia?",
+              "Quais as campanhas com o pior CAC?", "Qual o ROAS por canal?"):
+        r = perguntar(CON, q, _ctx())
+        assert "dedalo-midia.streamlit.app" not in r.texto, q

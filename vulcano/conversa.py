@@ -891,6 +891,28 @@ CONCEITOS += [
      "**esquecidos**, vencidos há mais de 30 dias. Esses a régua não salva "
      "mais: é decidir baixa e estorno. Cada esquecido é um D+7 que ninguém "
      "fez."),
+
+    (["onde investir", "onde eu invisto", "onde invisto", "quanto investir",
+      "dividir a verba", "divido a verba", "divisao da verba",
+      "para onde vai a verba", "pra onde vai a verba", "distribuir a verba",
+      "realocar a verba", "colocar mais verba", "por mais verba",
+      "dedalo", "adstock", "curva de hill", "marketing mix",
+      "pulso ou uniforme", "investir em pulso"],
+     "Onde investir a verba (Dédalo)",
+     "Eu mostro **o que aconteceu**: qual campanha encareceu, onde o ROAS "
+     "caiu e por quê. Para decidir **quanto pôr em cada mídia e campanha**, "
+     "a conta é outra, e quem faz é o "
+     "[**Dédalo**](https://dedalo-midia.streamlit.app/). Ele usa um MMM e "
+     "curvas de resposta para achar onde o próximo real rende mais, e tem "
+     "um simulador de pulso contra investimento uniforme.\n\n"
+     "Dois termos que aparecem lá: **adstock** é o efeito do anúncio que "
+     "fica para as semanas seguintes; **curva de Hill** é a que mostra a "
+     "campanha saturando, quando mais verba quase não traz cliente.\n\n"
+     "O caminho que eu sugiro: primeiro me pergunta \"quais as campanhas com "
+     "o pior CAC?\" ou \"por que o ROAS caiu?\". Depois leva a dúvida da "
+     "verba para lá. Só não copie o número daqui direto: o meu ROAS é de "
+     "último clique, e o Dédalo desconta quem viria de qualquer jeito. As "
+     "bases também são diferentes."),
 ]
 
 
@@ -939,6 +961,26 @@ def explicar(texto: str,
     if i18n.en():
         return CONCEITOS_EN[i][2], CONCEITOS_EN[i][3]
     return CONCEITOS[i][1], CONCEITOS[i][2]
+
+
+# "Onde devo investir a verba?" cita investimento, que é métrica, mas pede uma
+# DECISÃO, não um número. "Quanto foi investido por canal?" continua sendo dado:
+# por isso só valem verbos no infinitivo ou no presente, nunca "investido".
+_VERBA = re.compile(
+    r"\b(onde|quanto|como|em que|em qual|qual|quais)\b.{0,40}"
+    r"\b(investir|invisto|aplicar|colocar|coloco|ponho|botar|dividir|divido|"
+    r"distribuir|distribuo|realocar|alocar)\b.{0,40}"
+    r"\b(verba|orcamento|budget|dinheiro|midia|midias|campanha|campanhas|"
+    r"canal|canais)\b|"
+    r"\b(where|how much|how|which)\b.{0,30}\b(invest|put|split|allocate|"
+    r"reallocate)\b.{0,40}\b(budget|money|channels?|campaigns?|media)\b")
+
+
+def pergunta_de_verba(texto: str) -> Optional[tuple[str, str]]:
+    """O verbete do Dédalo, se a pergunta for sobre para onde mandar a verba."""
+    if not _VERBA.search(_normalizar(texto)):
+        return None
+    return explicar("onde investir")
 
 
 def definir_metrica(dom: Dominio, chave: str) -> str:

@@ -411,7 +411,11 @@ def _conversa_projetos() -> None:
     st.markdown(L("#### Achou o problema. E a verba, vai pra onde?",
                   "#### Found the problem. So where should the budget go?"))
     st.markdown(L("""
-Este painel mostra **o que mudou e em qual campanha**. A decisão de verba continua em outros três projetos:
+Este painel mostra **o que mudou e em qual campanha**. Para decidir **quanto pôr em cada mídia e campanha**, abra o
+[**Dédalo**](https://dedalo-midia.streamlit.app/): ele divide a verba do mês com ou sem MMM e tem um simulador de pulso contra
+investimento uniforme. Ou pergunte à Abigail: *"onde investir a verba?"*.
+
+Por trás dele estão três projetos, um para cada parte da conta:
 
 1. [**Ícaro**](https://icarocurvahill.streamlit.app/) divide a verba do mês entre as campanhas (CAC, LTV e ROAS).
 2. [**Multiverso**](https://multiverso-geolift.streamlit.app/) testa em algumas cidades e mede quanto a mídia trouxe de verdade.
@@ -420,7 +424,11 @@ Este painel mostra **o que mudou e em qual campanha**. A decisão de verba conti
 É também o jeito de corrigir o viés do último clique que aparece aqui em cima. Cada projeto usa a própria base, então a
 ligação é de método: os números de um não entram sozinhos no outro.
 """, """
-This dashboard shows **what changed and in which campaign**. The budget decision continues in three other projects:
+This dashboard shows **what changed and in which campaign**. To decide **how much to put in each channel and campaign**, open
+[**Dédalo**](https://dedalo-midia.streamlit.app/?lang=en): it splits the monthly budget with or without an MMM and has a simulator of pulses
+against even spending. Or ask Abigail: *"where should I invest the budget?"*.
+
+Behind it are three projects, one for each part of the math:
 
 1. [**Ícaro**](https://icarocurvahill.streamlit.app/?lang=en) splits the monthly budget across campaigns (CAC, LTV and ROAS).
 2. [**Multiverso**](https://multiverso-geolift.streamlit.app/) tests in a few cities and measures what the media really brought.

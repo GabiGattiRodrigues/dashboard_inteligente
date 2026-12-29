@@ -125,6 +125,7 @@ def _valores(chave_dominio: str, chave_dim: str) -> list[str]:
 
 
 def _ir_para(chave: str | None) -> None:
+    st.session_state["abrir_agente"] = False
     st.session_state["dominio"] = chave
     st.rerun()
 
@@ -1537,7 +1538,10 @@ def render_dashboard(chave: str) -> None:
     if dom.chave == "logistica":
         ordem += ["controle"]
     ordem += ["comparacao", "causa", "avaliacao", "sobre"]
-    abas = dict(zip(ordem, st.tabs([nomes[k] for k in ordem])))
+    # Quem chega por um link ?agente=... cai direto na conversa.
+    primeira = "agente" if st.session_state.get("abrir_agente") else "alertas"
+    abas = dict(zip(ordem, st.tabs([nomes[k] for k in ordem],
+                                   default=nomes[primeira])))
 
     with abas["alertas"]:
         aba_alertas(con, dom, fim, filtros)
@@ -1607,7 +1611,13 @@ def render_dashboard(chave: str) -> None:
 
 def main() -> None:
     _iniciar_idioma()
-    st.session_state.setdefault("dominio", None)
+    # ?agente=marketing abre direto no painel da Abigail (link usado pelo
+    # Dédalo). Só na primeira carga: depois quem manda é a navegação.
+    if "dominio" not in st.session_state:
+        pedido = str(st.query_params.get("agente", "")).lower()
+        valido = pedido in {d.chave for d in listar()}
+        st.session_state["dominio"] = pedido if valido else None
+        st.session_state["abrir_agente"] = valido
     atual = st.session_state["dominio"]
     if atual is None:
         render_capa()

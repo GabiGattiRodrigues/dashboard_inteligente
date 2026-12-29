@@ -777,4 +777,24 @@ CONCEITOS_EN: list[tuple[list[str], list[str], str, str]] = [
      "**forgotten** ones, overdue for more than 30 days. The rule can't "
      "save those anymore: it's time to decide write-off and refund. Each "
      "forgotten order is a D+7 nobody did."),
+
+    (["where to invest", "where should i invest", "how much to invest",
+      "split the budget", "budget split", "allocate the budget",
+      "budget allocation", "reallocate the budget", "where should the budget",
+      "dédalo", "daedalus", "hill curve", "media mix", "pulse or even", "pulsing"], [],
+     "Where to invest the budget (Dédalo)",
+     "I show **what happened**: which campaign got pricier, where ROAS "
+     "dropped and why. Deciding **how much to put in each channel and "
+     "campaign** is a different calculation, and that's the job of "
+     "[**Dédalo**](https://dedalo-midia.streamlit.app/?lang=en). It uses an "
+     "MMM and response curves to find where the next real earns the most, "
+     "and has a simulator of pulses against even spending.\n\n"
+     "Two terms you'll see there: **adstock** is the ad's effect that "
+     "carries over into the following weeks; the **Hill curve** shows a "
+     "campaign saturating, when more budget barely brings customers.\n\n"
+     "The path I suggest: first ask me \"which campaigns have the worst "
+     "CAC?\" or \"why did ROAS drop?\". Then take the budget question "
+     "there. Just don't copy the number straight from here: my ROAS is "
+     "last-click, and Dédalo discounts people who would have come anyway. "
+     "The datasets are different too."),
 ]

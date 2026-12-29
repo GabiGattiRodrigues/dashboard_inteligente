@@ -376,6 +376,16 @@ def _interpretar(pergunta: str, ctx: Contexto) -> dict[str, Any]:
         t, ["quanto", "compara", "ranking", "grafico", "how much",
             "how many", "chart", "graph"])
 
+    # "Onde invisto a verba?" pede decisão, não número: quem responde é o
+    # Dédalo, e a pessoa recebe o caminho até lá. Só na Abigail: verba de
+    # mídia é assunto de Marketing.
+    if dom.chave == "marketing":
+        verba = mod_conversa.pergunta_de_verba(pergunta)
+        if verba:
+            plano["intencao"] = "explicacao"
+            plano["conceito"] = verba
+            return plano
+
     # Dúvida de CONCEITO vem antes de tudo, inclusive de métrica citada:
     # "como você calcula o ticket médio?" cita a métrica mas não quer o valor
     # dela, quer a conta. Distinguir isso é o que separa um agente de um
@@ -1339,7 +1349,11 @@ def perguntar(
         return Resposta(texto=texto or "\n\n".join(linhas), plano=plano_ext,
                         fatos=fatos, tabela=tabela, grafico=grafico,
                         motor="llm" if texto else "deterministico")
-    if usar_llm:
+    # Decisão de verba tem resposta fixa, com link: nem o planejador nem o
+    # narrador do LLM entram, para o caminho até o Dédalo não se perder.
+    e_verba = (ctx.dominio.chave == "marketing"
+               and mod_conversa.pergunta_de_verba(pergunta) is not None)
+    if usar_llm and not e_verba:
         plano = interpretar_com_llm(pergunta, ctx)
         if plano is not None:
             motor = "llm"
